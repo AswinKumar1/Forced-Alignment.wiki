@@ -4,7 +4,7 @@ Is the process of taking the text transcription of an audio speech segment and d
 ## Contents
 * [Introduction](https://github.com/AswinKumar1/Forced-Alignment/wiki/_new#forced-alignment)
 * [Target functionality](https://github.com/AswinKumar1/Forced-Alignment/wiki/_new#target-functionality)
-* [Overview]
+* [Overview](https://github.com/AswinKumar1/Forced-Alignment/wiki/Home/_edit#overview)
 * [Dependencies]
 * [Steps Involved]
     1. 
@@ -49,7 +49,7 @@ This is a transcript of Donald Trump speaking, provided as a service by the broa
 
 This transcript is created live by professional captioners -- they type in the text as he speaks. Even though they're excellent at this, there is of course a slight gap in time between when he says something, and when the captioners has typed the text and it appears on the screen. This means that all the timestamps (on the left side -- the start time and the end time for each line -- are slightly wrong -- typically by something between three and ten seconds.
 
-Forced alignment brings the text into synchronization with the video and audio. Concretely, this means the forced alignment process needs to modify the timestamps so that they are exactly correct instead of delayed.
+Forced alignment brings the text into synchronization with the video and audio. Concretely, this means the forced alignment process needs to modify the time stamps so that they are exactly correct instead of delayed.
 
  So for instance the lines that now read:
 
@@ -64,6 +64,32 @@ Would be changed to read:
 The only change is in the timing. This is the task requirement.
 
 ##Overview
+The process takes a video file and its text transcription as input. From which we obtain the audio file and segment it into smaller files. These segments are then fed into acoustic and language models for phone level and word level transcription. This is then compared to the input text transcription and aligned according to their respective time stamps. 
 
+The following list of files executes the mentioned operation:
+* 001_audio_from_video.py   
+    * Function: Extracts audio from the given video file.   
+    * I/P: Path to directory containing Video files and Path to directory where the Audio file should be stored.   
+    * O/P: Extracted Audio files are stored in the given directory.   
+
+* run.sh   
+    * Function: Initialize the required directories and calls the scripts "chunk_big_file.sh" and "run_kaldi.sh".     
+    * I/P: Original audio file.   
+    * O/P: The Forced aligned textgrid is obtained.
+
+* chunk_big_file.sh  
+    * Function: Segmenting the original audio file into smaller segments.   
+    * I/P: Original audio file.  
+    * O/P: segmented audio files.  
+
+* run_kaldi.sh  
+    * Function:   
+        1. Prepares data   
+        2. Prepares LM  
+        3. Extracts MFCC features for audiobook data  
+        4. Decodes audiobook data using acoustic model trained on 100 hrs of clean Librispeech data  
+        5. Adapts acoustic model to the audio book data and decodes again (OPTIONAL)    
+    * I/P: segmented audio files.   
+    * O/P: Text file, word level and phone level transcription.  
 
 
