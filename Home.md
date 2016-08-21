@@ -90,6 +90,13 @@ The following list of files executes the mentioned operation:
         4. Decodes audiobook data using acoustic model trained on 100 hrs of clean Librispeech data  
         5. Adapts acoustic model to the audio book data and decodes again (OPTIONAL)    
     * I/P: segmented audio files.   
-    * O/P: Text file, word level and phone level transcription.  
+    * O/P: Text file, word level and phone level transcription.   
+
+* path.sh  
+    * Function: It initializes the path variables.
+
+* output_lab_and_confidence_info.sh  
+    * Function: 
+ 
 
 
