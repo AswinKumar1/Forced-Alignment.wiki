@@ -146,9 +146,15 @@ The above installation procedure can also be found in http://jrmeyer.github.io/k
     * First check for the dependency using 'module spider ffmpeg'.  
     * If not, then install it using 'module load ffmpeg'.  
 
-##Steps Involved:   
-
-
+##Steps Involved:     
+    ### Training the Models:  
+        * Acoustic model is trained with 100 hours of clear speech data from Librispeech.    
+            * `du -h data/tinyshakespeare/input.txt `  
+              `th train.lua -help`  
+              `du -h data/philosopher/input.txt `  
+              `th train.lua -data_dir data/philosopher/ -rnn_size 300 -num_layers 3 -dropout 0.5`  
+              `th train.lua -data_dir data/philosopher/ -rnn_size 300 -num_layers 3 -dropout 0.5 -init_from'                      
+              `cv/lm_lstm_epoch6.48_1.0080.t7 `  
    
 
 
