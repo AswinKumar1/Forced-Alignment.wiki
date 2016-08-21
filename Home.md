@@ -1,0 +1,68 @@
+# Forced-Alignment
+Is the process of taking the text transcription of an audio speech segment and determining where in time particular words occur in the speech segment.
+
+## Contents
+* [Introduction](https://github.com/AswinKumar1/Forced-Alignment/wiki/_new#forced-alignment)
+* [Target functionality](https://github.com/AswinKumar1/Forced-Alignment/wiki/_new#target-functionality)
+* [Overview]
+* [Dependencies]
+* [Steps Involved]
+    1. 
+    2. 
+    3. 
+    4. 
+    5. 
+
+## Target Functionality
+Red Hen records more than a hundred hours of television news each day. Inside the video files we capture are embedded closed captions (teletext in the DVB standard) like this from the file 2016-08-03_2000_US_MSNBC_MSNBC_Live.txt:
+
+`20160803200006.067|20160803200006.568|CC1|WE'VE BEEN HUMILIATED BY`   
+`20160803200006.701|20160803200008.536|CC1|PRESIDENT OBAMA AND HIS`   
+`20160803200008.703|20160803200008.937|CC1|POLICIES.`   
+`20160803200009.070|20160803200011.372|CC1|WE'VE BEEN HUMILIATED BY THE`  
+`20160803200011.506|20160803200013.708|CC1|IRAN DEAL TO START OFF WITH`  
+`20160803200013.842|20160803200017.745|CC1|WHERE THEY GET BACK 50`  
+`20160803200017.879|20160803200018.079|CC1|BILLION.`  
+`20160803200018.213|20160803200021.216|CC1|WE'VE BEEN HUMILIATED AS A`  
+`20160803200021.349|20160803200023.885|CC1|COUNTRY WHEN THEY TOOK OUR`  
+`20160803200024.018|20160803200024.219|CC1|SAILORS.`  
+`20160803200024.352|20160803200026.087|CC1|THEY FORCED THEM TO THEIR KNEES,`  
+`20160803200026.221|20160803200028.523|CC1|AND THE ONLY REASON WE GOT THEM`  
+`20160803200028.656|20160803200031.392|CC1|BACK IS BECAUSE WE HADN'T PAID`  
+`20160803200031.526|20160803200032.560|CC1|THE MONEY YET.`  
+`20160803200032.694|20160803200035.063|CC1|AND THAT'S THE ONLY REASON WE`  
+`20160803200035.196|20160803200036.364|CC1|GOT THEM BACK, OTHERWISE THEY`  
+`20160803200036.497|20160803200038.232|CC1|WOULD HAVE HAD TO WAIT UNTIL I`  
+`20160803200038.366|20160803200039.767|CC1|BECAME PRESIDENT.`  
+`20160803200039.901|20160803200042.403|CC1|BELIEVE ME, THEY WOULD HAVE COME`  
+`20160803200042.537|20160803200043.037|CC1|BACK FAST.`  
+`20160803200043.171|20160803200044.105|CC1|THEY WOULD HAVE COME BACK VERY`  
+`20160803200044.238|20160803200046.174|CC1|FAST.`  
+`20160803200046.341|20160803200048.343|CC1|YOU LOOK AT OUR NUMBERS, JUST`  
+`20160803200048.476|20160803200051.546|CC1|TAKE A LOOK AT THE NUMBERS.`  
+`20160803200051.679|20160803200052.814|CC1|HOMEOWNERSHIP, THE LOWEST`  
+`20160803200052.947|20160803200054.749|CC1|NUMBER, THE WORST NUMBER THAT`  
+`20160803200054.882|20160803200058.119|CC1|IT'S BEEN IN 50 YEARS.`  
+`20160803200058.252|20160803200058.619|CC1|HOMEOWNERSHIP.`  
+
+This is a transcript of Donald Trump speaking, provided as a service by the broadcast station (MSNBC in this case) to people who are hard of hearing, as mandated by the Federal Communications Commission in the US, and similar legislatioin in other countries.
+
+This transcript is created live by professional captioners -- they type in the text as he speaks. Even though they're excellent at this, there is of course a slight gap in time between when he says something, and when the captioners has typed the text and it appears on the screen. This means that all the timestamps (on the left side -- the start time and the end time for each line -- are slightly wrong -- typically by something between three and ten seconds.
+
+Forced alignment brings the text into synchronization with the video and audio. Concretely, this means the forced alignment process needs to modify the timestamps so that they are exactly correct instead of delayed.
+
+ So for instance the lines that now read:
+
+`20160803200043.171|20160803200044.105|CC1|THEY WOULD HAVE COME BACK VERY  `
+`20160803200044.238|20160803200046.174|CC1|FAST.  `
+
+Would be changed to read:
+
+`20160803200040.151|20160803200042.305|CC1|THEY WOULD HAVE COME BACK VERY  `
+`20160803200042.338|20160803200043.084|CC1|FAST.  `
+
+The only change is in the timing. This is the task requirement.
+
+##Overview
+
+
