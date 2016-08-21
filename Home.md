@@ -147,15 +147,26 @@ The above installation procedure can also be found in http://jrmeyer.github.io/k
     * If not, then install it using 'module load ffmpeg'.  
 
 ##Steps Involved:     
-    ### Training the Models:  
-        * Acoustic model is trained with 100 hours of clear speech data from Librispeech.    
-            * `du -h data/tinyshakespeare/input.txt `  
-              `th train.lua -help`  
+### Training the Models: 
+ 
+* Acoustic model is trained with 100 hours of clear speech data from Librispeech.    
+
+  
+              `du -h data/tinyshakespeare/input.txt `    
+              `th train.lua -help`   
               `du -h data/philosopher/input.txt `  
               `th train.lua -data_dir data/philosopher/ -rnn_size 300 -num_layers 3 -dropout 0.5`  
               `th train.lua -data_dir data/philosopher/ -rnn_size 300 -num_layers 3 -dropout 0.5 -init_from'                      
               `cv/lm_lstm_epoch6.48_1.0080.t7 `  
    
+### Obtaining the video and text files:  
+* RedHen holds more than hundered hours of Television news every day. This can be obtained using  
+
+
+`ssh redalpha  `          
+`rsync redalpha:~/falign/2006/2006-01/2006-01-02 ~/tv/ -avn (gets 8-hour files if you remove the final n)`          
+`rsync redalpha:~/falign/2016/2016-07/2016-07-15 ~/tv/ -avn (gets regular mainly one-hour files if you remove the final n) `           
+
 
 
 
