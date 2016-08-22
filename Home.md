@@ -1,5 +1,5 @@
 # Forced-Alignment
-Is the process of taking the text transcription of an audio speech segment and determining where in time particular words occur in the speech segment.
+Is the process of taking the text transcription of an audio speech segment and determining where in time particular words occur in the speech segment. A project developed under RedHenLab during Google Summer of Code - 2016.  
 
 ## Contents
 * [Introduction](https://github.com/AswinKumar1/Forced-Alignment/wiki/_new#forced-alignment)
