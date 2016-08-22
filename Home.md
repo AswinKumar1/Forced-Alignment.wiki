@@ -163,10 +163,22 @@ The above installation procedure can also be found in http://jrmeyer.github.io/k
 * RedHen holds more than hundered hours of Television news every day. This can be obtained using  
 
 
-`ssh redalpha  `          
-`rsync redalpha:~/falign/2006/2006-01/2006-01-02 ~/tv/ -avn (gets 8-hour files if you remove the final n)`          
-`rsync redalpha:~/falign/2016/2016-07/2016-07-15 ~/tv/ -avn (gets regular mainly one-hour files if you remove the final n) `           
+    `ssh redalpha  `          
+    `rsync redalpha:~/falign/2006/2006-01/2006-01-02 ~/tv/ -avn (gets 8-hour files if you remove the final n)`          
+    `rsync redalpha:~/falign/2016/2016-07/2016-07-15 ~/tv/ -avn (gets regular mainly one-hour files if you remove the final n) `           
 
+### Extracting Audio from the video files:  
+* Run the python as mentioned below:   
+    `python 001_audio_from_video.py <path/containing/video_file> <path/to/audio_file>`  
+
+### Decoding the Audio file:   
+* Running the following instruction will give you the text, word_level transcription, phone_level transcription.   
+    `sh run.sh <path/to/audio_file>`   
+The outputs can be found in data_for_TTS/etc, data_for_TTS/wd_level, data_for_TTS/phn_level.
+
+### Alignment of the Textgrid: 
+* Compares the word_level transcription with the provided text and aligns it.   
+Currently,this work is still in progress will be updated soon.
 
 
 
