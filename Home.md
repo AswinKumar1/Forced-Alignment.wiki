@@ -150,7 +150,8 @@ The above installation procedure can also be found in [Kald_Install](http://jrme
 
 * ffmpeg:  
     * First check for the dependency using `module spider ffmpeg`.  
-    * If not, then install it using `module load ffmpeg`.  
+    * If not, then install it using `module load ffmpeg`.   
+All these Dependencies can be found in HPC ~/Pipeline/kaldi-trunks/tools/
 
 ##Steps Involved:     
 ### Training the Models: 
