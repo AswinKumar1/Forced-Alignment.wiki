@@ -5,13 +5,14 @@ Is the process of taking the text transcription of an audio speech segment and d
 * [Introduction](https://github.com/AswinKumar1/Forced-Alignment/wiki/_new#forced-alignment)
 * [Target functionality](https://github.com/AswinKumar1/Forced-Alignment/wiki/_new#target-functionality)
 * [Overview](https://github.com/AswinKumar1/Forced-Alignment/wiki/Home/_edit#overview)
-* [Dependencies]
-* [Steps Involved]
-    1. 
-    2. 
-    3. 
-    4. 
-    5. 
+* [Dependencies](https://github.com/AswinKumar1/Forced-Alignment/wiki/Home/_edit#dependencies)
+    * [Installation of Dependencies](https://github.com/AswinKumar1/Forced-Alignment/wiki#installation-of-dependencies)
+* [Steps Involved](https://github.com/AswinKumar1/Forced-Alignment/wiki#steps-involved)
+    * [Training the models](https://github.com/AswinKumar1/Forced-Alignment/wiki#training-the-models)
+    * [Obtaining the video and text files](https://github.com/AswinKumar1/Forced-Alignment/wiki#obtaining-the-video-and-text-files)
+    * [Extracting audio from video](https://github.com/AswinKumar1/Forced-Alignment/wiki#extracting-audio-from-the-video-files)
+    * [Decoding the Audio file](https://github.com/AswinKumar1/Forced-Alignment/wiki#decoding-the-audio-file)
+    * [Alignment of the Textgrid](https://github.com/AswinKumar1/Forced-Alignment/wiki#alignment-of-the-textgrid)
 
 ## Target Functionality
 Red Hen records more than a hundred hours of television news each day. Inside the video files we capture are embedded closed captions (teletext in the DVB standard) like this from the file 2016-08-03_2000_US_MSNBC_MSNBC_Live.txt:
