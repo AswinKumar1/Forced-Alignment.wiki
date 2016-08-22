@@ -114,38 +114,38 @@ The following softwares are required for executing this project. And present in 
 
 ###Installation of Dependencies 
 * Kaldi:  
-    * git clone https://github.com/kaldi-asr/kaldi.git  
-    * make -j 4  
-    * ./configure.  
+    * `git clone https://github.com/kaldi-asr/kaldi.git`  
+    * `make -j 4`  
+    * `./configure.`  
 The above installation procedure can also be found in http://jrmeyer.github.io/kaldi/2016/01/26/Installing-Kaldi.html  
 
 * SRILM:  
     * There is no proper guide for installation on HPC. So, I used 'scp' command to transfer the tar file from my local machine to remote machine.  
     * Download the setup from the official site. www.speech.sri.com/projects/srilm/download.html   
-    * Run from your local machine: 'scp path/to/file/ username@hpc1:/path/to/file/  
-    * Untar it using -xvcf file.tar.gz  
-
+    * Run from your local machine: `scp path/to/file/ username@hpc1:/path/to/file/`    
+    * Untar it using `tar -xvcf file.tar.gz `   
+ 
 * IRSTLM:  
-    * wget <url for download>   
-    * untar it sing -xvcf file.tar.gz  
+    * `wget <url for download>`    
+    * untar it using `tar -xvcf file.tar.gz `   
 
 * ATLAS:   
     * This dependency is available as a supportive model along with kaldi.
 
 * SOX: 
-    * Request your admin to install it using 'yum install sox'.  
+    * Request your admin to install it using `yum install sox`.  
 
 * Python:
-    * First check whether it is installed using 'module avail python'  
-    * If not, then install it using 'module load python'.  
+    * First check whether it is installed using `module avail python`  
+    * If not, then install it using `module load python`.  
 
 * Edinburgh Speech tools:  
-    * wget http://www.cstr.ed.ac.uk/projects/speech_tools/  
+    * `wget http://www.cstr.ed.ac.uk/projects/speech_tools/`  
     * Untar it and follow the INSTALL file.  
 
 * ffmpeg:  
-    * First check for the dependency using 'module spider ffmpeg'.  
-    * If not, then install it using 'module load ffmpeg'.  
+    * First check for the dependency using `module spider ffmpeg`.  
+    * If not, then install it using `module load ffmpeg`.  
 
 ##Steps Involved:     
 ### Training the Models: 
